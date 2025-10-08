@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import styles from "./Pillars.module.css";
 import Image from "next/image";
 import Pic1 from "@/../public/gh.jpg";
 import Pic2 from "@/../public/VR.jpg";
