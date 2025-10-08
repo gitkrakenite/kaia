@@ -1,0 +1,22 @@
+.textItalic {
+  font-family: cursive;
+  font-style: italic;
+}
+
+.abtButton {
+  background-color: #0067b8;
+  padding: 15px 25px;
+  border-radius: 15px;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.abtButton:hover {
+  border: 1px solid #004a8f;
+  background: none;
+  color: #004a8f;
+}

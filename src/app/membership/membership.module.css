@@ -1,0 +1,15 @@
+.topContainerGradient {
+  background: linear-gradient(90deg, #003a66 0%, #0067b8 100%);
+  padding-top: 4em;
+  padding-bottom: 4em;
+  padding-left: 5em;
+}
+
+.heroButton {
+  background-color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  color: #0067b8;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}

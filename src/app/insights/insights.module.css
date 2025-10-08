@@ -1,0 +1,6 @@
+.topContainerGradient {
+  background: linear-gradient(90deg, #003a66 0%, #0067b8 100%);
+  padding-top: 4em;
+  padding-bottom: 4em;
+  padding-left: 5em;
+}
