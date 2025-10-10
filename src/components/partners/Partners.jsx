@@ -9,7 +9,7 @@ import undp from "@/../public/undp.jpg";
 
 const Partners = () => {
   return (
-    <div className="mt-[5em]">
+    <div className="mt-[3em]">
       <div>
         <h2 className="text-5xl text-center  mb-8 text-zinc-800 ">
           Our Top <span className="textItalic">Partners</span>

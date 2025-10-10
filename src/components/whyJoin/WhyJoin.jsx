@@ -143,7 +143,7 @@ const WhyJoin = () => {
   ];
 
   return (
-    <div className="mt-[3.5em] ">
+    <div className="mt-[3.5em] p-5">
       {/*  */}
       <h2 className="text-3xl sm:text-5xl font-bold mb-8 text-zinc-800 text-center">
         Benefits of Joining KAIA

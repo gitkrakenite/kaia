@@ -13,3 +13,11 @@
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
+
+@media (max-width: 500px) {
+  .topContainerGradient {
+    padding-top: 4em;
+    padding-bottom: 4em;
+    padding-left: 1em;
+  }
+}

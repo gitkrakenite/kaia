@@ -55,31 +55,25 @@ const Courses = () => {
       desc: "Enhance your productivity skills with generative AI, provided by Microsoft and LinkedIn.",
       photo: Productivity,
     },
-
+  ];
+  const platform = [
     {
-      tag: "Github Copilot",
-      title: "App development by using Github Copilot",
-      desc: "Learn how Github Copilot can help you write code faster and more efficiently.",
-      photo: Copilot,
-    },
-
-    {
-      tag: "Cybersecurity",
-      title: "Career Essentials in Cybersecurity",
-      desc: "Discover the skills needed for a career in cybersecurity.",
-      photo: Cyber,
+      id: 1,
+      organization: "Microsoft",
+      title: "AI Skills Navigator",
+      link: "https://aiskillsnavigator.microsoft.com/en-us?industry=nonprofit",
     },
     {
-      tag: "Data Analytics",
-      title: "Career Essentials in Data Analysis",
-      desc: "Explore the exiciting world of data analytics and its career opportunities.",
-      photo: Data,
+      id: 2,
+      organization: "KEPSA",
+      title: "DSEAP Platform",
+      link: "https://kepsa-dseap.azurefd.net/",
     },
     {
-      tag: "AI Tools and Applications",
-      title: "Microsoft Azure AI Fundamentals",
-      desc: "Empower your solutions with Microsoft Azure's easy-to-use services.",
-      photo: Azure,
+      id: 3,
+      organization: "UNDP",
+      title: "Regional Centre of Competence",
+      link: "https://www.undp.org/kenya/africa-center-competence-digital-and-artificial-intelligence-skilling",
     },
   ];
   return (
@@ -89,12 +83,29 @@ const Courses = () => {
           <span className="textItalic">Get ahead </span> with curated AI courses
         </h2>
         <p className="text-xl text-center text-zinc-600  mb-[1em] ">
-          Explore our selection of top AI courses, handpicked to boost your
+          Explore a broad selection of top AI courses, handpicked to boost your
           skills and knowledge in this rapidly evolving field.
         </p>
-        <Link href="https://kepsa-dseap.azurefd.net/" className="text-center">
+        {/* <Link href="https://kepsa-dseap.azurefd.net/" className="text-center">
           <p className="text-blue-600 cursor-pointer ">See more courses</p>
-        </Link>
+        </Link> */}
+      </div>
+      {/* platforms */}
+      <div className="mt-[1em]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          {platform.map((item) => (
+            <div key={item.id}>
+              <div className="border border-[#0067b8] rounded-lg p-8">
+                <Link href={item.link} target="_blank">
+                  <h2 className="text-center text-3xl mb-4">
+                    {item.organization}
+                  </h2>
+                  <h3 className="text-center text-blue-800">{item.title}</h3>
+                </Link>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
       <div>
         <div className="mt-[1em]">

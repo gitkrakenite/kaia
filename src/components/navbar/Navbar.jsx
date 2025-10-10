@@ -11,7 +11,8 @@ const Navbar = () => {
     // { id: 2, title: "About", goTo: "/about" },
     { id: 3, title: "Membership", goTo: "/membership" },
     // { id: 4, title: "Events", goTo: "#" },
-    { id: 5, title: "Insights", goTo: "/insights" },
+    // { id: 5, title: "Insights", goTo: "/insights" },
+    { id: 5, title: "Request information", goTo: "/contact" },
     { id: 6, title: "Account", goTo: "/login" },
   ];
 

@@ -6,6 +6,7 @@ import styles from "./membership.module.css";
 import Footer from "@/components/footer/Footer";
 import { useRouter } from "next/router";
 import Link from "next/link";
+import WhyJoin from "@/components/whyJoin/WhyJoin";
 
 const Membership = () => {
   return (
@@ -14,13 +15,15 @@ const Membership = () => {
       <div className="mt-[6em]" />
       {/* top part */}
       <div className={styles.topContainerGradient}>
-        <div className="flex items-center">
-          <div className="flex-[0.5]">
-            <h2 className="text-white text-5xl mb-4">Browse KAIA's</h2>
+        <div className="flex flex-col md:flex-row items-center">
+          <div className="flex-[0.4] lg:flex-[0.5]">
+            <h2 className="text-white text-center sm:text-start text-5xl mb-4">
+              Browse KAIA's
+            </h2>
             <p className="textItalic text-3xl text-white mb-8"> - Members</p>
           </div>
           <div className="flex-[0.5]">
-            <p className="text-white">
+            <p className="hidden md:block text-white">
               Our work is dedicated to turning isolated advancements into a
               coordinated national movement, ensuring that the immense benefits
               of AI drive economic prosperity, create future-ready jobs, and
@@ -38,6 +41,8 @@ const Membership = () => {
           </div>
         </div>
       </div>
+
+      <WhyJoin />
 
       {/* list */}
       <MemberList />

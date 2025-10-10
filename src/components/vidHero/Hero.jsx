@@ -29,7 +29,7 @@ const VidHero = () => {
 
   return (
     <div className="">
-      <div className="relative w-full h-[93vh] overflow-hidden">
+      <div className="relative w-full h-[98vh] overflow-hidden">
         {/* background video */}
         <video
           //key={currentVideo} // ensures reload when video index changes
@@ -49,13 +49,13 @@ const VidHero = () => {
         <div className="absolute w-full h-full top-0 flex flex-col justify-center items-center px-2 sm:px-5 text-white gap-5">
           <div>
             <h2
-              className="text-center text-3xl md:text-6xl font-bold"
+              className="text-center text-3xl md:text-5xl lg:text-6xl font-bold"
               style={{ lineHeight: "1.7em" }}
             >
               KENYA ARTIFICIAL INTELLIGENCE ALLIANCE
             </h2>
             <h2
-              className="text-center text-3xl md:text-6xl font-bold"
+              className="text-center text-3xl md:text-5xl lg:text-6xl font-bold"
               style={{ lineHeight: "1.7em" }}
             >
               KAIA

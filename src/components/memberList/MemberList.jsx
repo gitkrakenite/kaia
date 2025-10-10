@@ -71,7 +71,10 @@ const MemberList = () => {
       <div className="">
         {/* search */}
         <p className="mb-2 ">Search</p>
-        <div className="flex justify-start mb-[2em] items-center gap-4 border border-gray-400 w-[20%] p-2 rounded-xl">
+        <div
+          className="flex justify-start mb-[2em] items-center gap-4 border 
+        border-gray-400 w-[65%]  sm:w-[45%]  lg:w-[30%] xl:w-[20%] p-2 rounded-xl"
+        >
           <IoIosSearch className="text-2xl font-bold " />
           <input
             type="text"
@@ -82,7 +85,7 @@ const MemberList = () => {
         </div>
 
         <p className="mt-[2em] mb-10 text-end">{members.length} results</p>
-        <div className="grid grid-cols-4 gap-8 mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-8 mb-10">
           {members.map((member) => (
             <Link key={member.id} href={member.linkUrl} target="_blank">
               <div>
