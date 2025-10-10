@@ -8,7 +8,7 @@ import Link from "next/link";
 const Need = () => {
   return (
     <div>
-      <div className="relative w-full h-[80vh] sm:h-[72vh]  md:h-[68vh] lg:h-[62vh] xl:h-[60vh] overflow-hidden">
+      <div className="relative w-full h-[92vh] sm:h-[72vh]  md:h-[68vh] lg:h-[62vh] xl:h-[60vh] overflow-hidden">
         {/* background video */}
         <Image
           //key={currentVideo} // ensures reload when video index changes
