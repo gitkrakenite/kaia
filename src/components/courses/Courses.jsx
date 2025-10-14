@@ -17,6 +17,13 @@ import Mic from "@/../public/microsoft.png";
 import Linkedin from "@/../public/linkedin.png";
 import Assess from "@/../public/assess.png";
 
+import { RiAiGenerate2 } from "react-icons/ri";
+import { TbAlignRight2 } from "react-icons/tb";
+import { CiTextAlignCenter } from "react-icons/ci";
+import { GoNorthStar } from "react-icons/go";
+import { IoChatbubblesOutline } from "react-icons/io5";
+import { LiaBullseyeSolid } from "react-icons/lia";
+
 const Courses = () => {
   const handleClick = async () => {
     try {
@@ -27,35 +34,6 @@ const Courses = () => {
     }
   };
 
-  const courses = [
-    {
-      tag: "Organization Leader",
-      title: "AI for Organizational Leaders",
-      desc: "Equip yourself with AI knowledge to lead your organization into the future.",
-      photo: Photo2,
-    },
-
-    {
-      tag: "Generative AI Ethics",
-      title: "Generative AI and Ethics",
-      desc: "Explore the ethical implications of generative AI and  the urgency of addressing these challenges.",
-      photo: Ethics,
-    },
-
-    {
-      tag: "Trainer",
-      title: "Intro to Generative AI for Trainers",
-      desc: "Equip yourself with the knowledge to train others in generative AI.",
-      photo: Data,
-    },
-
-    {
-      tag: "Generative AI Productivity",
-      title: "Build Your Generative AI Productivity Skills",
-      desc: "Enhance your productivity skills with generative AI, provided by Microsoft and LinkedIn.",
-      photo: Productivity,
-    },
-  ];
   const platform = [
     {
       id: 1,
@@ -76,22 +54,116 @@ const Courses = () => {
       link: "https://www.undp.org/kenya/africa-center-competence-digital-and-artificial-intelligence-skilling",
     },
   ];
+
+  const contents = [
+    {
+      id: 1,
+      icon: <RiAiGenerate2 size={24} className="text-[#0067b8]" />,
+      title: "Generative AI and new scenarios",
+      desc: "What it is, how it works, and which tools to use (Copilot, ChatGPT, Claude, Gemini). Opportunities and limitations of generative AI applied to the workplace.",
+    },
+    {
+      id: 2,
+      icon: <TbAlignRight2 size={24} className="text-[#0067b8]" />,
+      title: "Ethics, safety and regulations",
+      desc: "Risks, opportunities, and rules for the responsible and ethical use of AI: from the AI ​​Act to the GDPR, to ensure trust and competitiveness.",
+    },
+    {
+      id: 3,
+      icon: <CiTextAlignCenter size={24} className="text-[#0067b8]" />,
+      title: "Effective prompts",
+      desc: "Prompt engineering techniques for effective results: from marketing to data analysis, from documentation to decision-making.",
+    },
+    {
+      id: 4,
+      icon: <GoNorthStar size={24} className="text-[#0067b8]" />,
+      title: "AI for productivity",
+      desc: "Concrete applications of AI for business: marketing automation, customer service, predictive analytics, and document management.",
+    },
+    {
+      id: 5,
+      icon: <IoChatbubblesOutline size={24} className="text-[#0067b8]" />,
+      title: "Intelligent agents",
+      desc: "Autonomous systems that simplify complex processes, optimize workflows, and improve organizations' operational efficiency.",
+    },
+    {
+      id: 6,
+      icon: <LiaBullseyeSolid size={24} className="text-[#0067b8]" />,
+      title: "Other resources",
+      desc: "To best complete your learning path, discover",
+      link: "https://aiskillsnavigator.microsoft.com/it-it",
+    },
+  ];
   return (
     <div>
       <div className="mt-[3em]">
-        <h2 className="text-5xl text-center  mb-8 text-zinc-800 ">
-          <span className="textItalic">Get ahead </span> with curated AI courses
-        </h2>
+        <h2 className="text-center  mb-8 headerText ">Training Content</h2>
         <p className="text-xl text-center text-zinc-600  mb-[1em] ">
-          Explore a broad selection of top AI courses, handpicked to boost your
-          skills and knowledge in this rapidly evolving field.
+          Explore our broad selection of curated AI courses from our partners
+          for individuals, organizations, SME’s and much more.
         </p>
-        {/* <Link href="https://kepsa-dseap.azurefd.net/" className="text-center">
-          <p className="text-blue-600 cursor-pointer ">See more courses</p>
-        </Link> */}
+
+        <div className="grid  sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10  mb-[3em] mt-[2em] ">
+          {contents.map((item) => (
+            <div key={item.id}>
+              <div className="flex gap-4">
+                <div>{item.icon}</div>
+                <div>
+                  <h2>{item.title}</h2>
+                  <p>
+                    {item.desc}{" "}
+                    {item.link && (
+                      <Link
+                        href={item.link}
+                        target="_blank"
+                        className="text-[#0067b8] underline"
+                      >
+                        additional training content and in-depth materials.
+                      </Link>
+                    )}
+                  </p>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <Link
+          href="https://kepsa-dseap.azurefd.net/"
+          className="flex justify-center cursor-pointer"
+        >
+          <button className="bg-[#0067b8] text-white px-4 py-2 rounded-md cursor-pointer">
+            Unlock your AI skills
+          </button>
+        </Link>
+
+        {/* overflow content */}
+        {/* <div className="relative mt-8 w-full h-[30vh] overflow-hidden">
+          <div>
+            <Image
+              src={Passport}
+              alt="AI Passport"
+              className="w-full object-cover "
+            />
+          </div>
+         
+          <div className="absolute top-0 left-0 w-full h-full bg-[rgba(0,0,0,.9)] " />
+          
+          <div className="absolute w-full h-full top-0 flex flex-col justify-center items-center px-5 text-white gap-5">
+            <div>
+              <h2
+                className=" text-center text-6xl font-bold "
+                style={{ lineHeight: "1.7em" }}
+              >
+                Unlock your AI skills
+              </h2>
+            </div>
+          </div>
+        </div> */}
       </div>
+
       {/* platforms */}
-      <div className="mt-[1em]">
+      {/* <div className="mt-[1em]">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
           {platform.map((item) => (
             <div key={item.id}>
@@ -106,48 +178,11 @@ const Courses = () => {
             </div>
           ))}
         </div>
-      </div>
-      <div>
-        <div className="mt-[1em]">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-6 mt-5  mb-[3em]">
-            {courses.map((topic, index) => (
-              <div key={index} className="cardShadow p-3 rounded-lg">
-                <Link
-                  href="https://kepsa-dseap.azurefd.net/"
-                  target="_blank"
-                  style={{ color: "inherit" }}
-                >
-                  <Image
-                    src={topic.photo}
-                    alt=""
-                    height={200}
-                    width={400}
-                    className="rounded-xl max-h-[200px] w-full"
-                  />
-                  <div className="mt-3 mb-3 flex justify-between items-center">
-                    <p className="text-blue-600   font-semibold">{topic.tag}</p>
-                    <p className="text-sm font-semibold text-gray-500">Free</p>
-                  </div>
-                  <p className="text-lg font-bold my-2 text-gray-600">
-                    {topic.title}
-                  </p>
-                  <p className="text-md text-gray-600">{topic.desc}</p>
-                  <div>
-                    <div className="flex justify-between items-center mt-3">
-                      <Image src={Mic} alt="" className="w-[85px]" />
-                      <Image src={Linkedin} alt="" className="w-[85px]" />
-                    </div>
-                  </div>
-                </Link>
-              </div>
-            ))}
-          </div>
-        </div>
-        {/*  */}
-      </div>
+      </div> */}
+
       {/* assess */}
       {/* Assess Your skills */}
-      <div className=" mt-0 sm:mt-[2em] flex flex-col md:flex-row justify-evenly items-center gap-[30px] md:gap-[70px]">
+      {/* <div className=" mt-0 sm:mt-[2em] flex flex-col md:flex-row justify-evenly items-center gap-[30px] md:gap-[70px]">
         <div className="flex-[0.5]">
           <p className="text-3xl font-semibold">Assess your skills</p>
           <p className=" my-4 sm:my-16">
@@ -167,7 +202,7 @@ const Courses = () => {
         <div className="flex-[0.5]">
           <Image src={Assess} alt="" />
         </div>
-      </div>
+      </div> */}
       {/*  */}
     </div>
   );

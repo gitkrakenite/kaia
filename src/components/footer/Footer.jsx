@@ -6,21 +6,11 @@ import { CiCalendar } from "react-icons/ci";
 
 const Footer = () => {
   return (
-    <div>
-      <div className="flex flex-col justify-center items-center text-center  gap-8 mb-8">
-        {/* logo section */}
+    <div className="">
+      <div className="flex flex-col md:flex-row justify-between items-center text-center  gap-8  bg-[#0067b8] text-white py-10 px-[2em]  xl:px-[5em] ">
         <div>
-          <h2 className="font-bold text-3xl mb-3">KAIA</h2>
-          <p className="font-semibold text-lg mb-5">
-            Kenya Artificial Intelligence Alliance
-          </p>
-
-          <p className="text-sm">
-            Turning isolated advancements into a coordinated national movement
-          </p>
+          <p>© Copyright 2023 KEPSA | All rights reserved.</p>
         </div>
-
-        <p>© Copyright 2023 KEPSA | All rights reserved.</p>
 
         {/* contact information */}
         <div>

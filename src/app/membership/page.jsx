@@ -18,7 +18,7 @@ const Membership = () => {
         <div className="flex flex-col md:flex-row items-center">
           <div className="flex-[0.4] lg:flex-[0.5]">
             <h2 className="text-white text-center sm:text-start text-5xl mb-4">
-              Browse KAIA's
+              Browse Kenya AI Skilling Alliance
             </h2>
             <p className="textItalic text-3xl text-white mb-8"> - Members</p>
           </div>

@@ -12,39 +12,48 @@ import Linkedin from "@/../public/linkedin.png";
 import Image from "next/image";
 import { useRouter } from "next/router";
 import { MdKeyboardArrowRight } from "react-icons/md";
+import Link from "next/link";
 
-const Insights = () => {
+const NewsCarousel = () => {
   const items = [
     {
       id: 1,
       author: "KEPSA",
-      title: "Career Essentials in Generative AI",
-      desc: "Learn essential skills in generative AI, brought to you by Microsoft and LinkedIn.",
+      title:
+        "KEPSA Scale-Up Circle Entrepreneurs Dinner Sparks Entrepreneurial Growth in the Kenyan Tech Space",
+      desc: "On 25th September 2025, Kenya Private Sector Alliance (KEPSA), facilitated a scale-up circle networking dinner held in Nairobi and attracted 23 entrepreneurs. The networking dinner, themed “Tech, Capital, and Growth,” explored how tech founders are building scalable solutions for African markets and what stands in their way.",
       image: Pic1,
+      date: "August 25, 2025",
     },
     {
       id: 2,
-      author: "ILO",
-      title: "Generative AI Ethics",
-      desc: "Explore the ethical implications of generative AI and understand the urgency of addressing these challenges.",
+      author: "KEPSA",
+      title: "TEXTILE & APPAREL ROUNDTABLE ON THE SIDELINES OF UNGA",
+      desc: "The top 10 U.S. retailers and importers of apparel, along with the American Apparel & Footwear Association (AAFA), met with Hon. Lee Kinyanjui, Cabinet Secretary, Ministry of Investments, Trade, and Industry (MITI) in New York on 24th September 2025. Kenya Inv",
       image: Pic2,
+      date: "September 1, 2025",
     },
     {
       id: 3,
-      author: "Microsoft",
-      title: "Microsoft Azure AI Fundamentals",
-      desc: "Artificial Intelligence (AI) empowers amazing new solutions and experiences; and Microsoft Azure provides easy to use services to help you get started.",
+      author: "KEPSA",
+      title:
+        "KEPSA AND DEL MONTE KENYA ENGAGE ON POLICY AND INVESTMENT EXPANSION",
+      desc: "During the meeting, KEPSA acknowledged Del Monte's status as a reputable and compliant investor in Kenya, exhibiting high ethical standards. As a member of KEPSA, Del Monte will receive support on relevant policy and regulatory issues to facilitate fair resolutions with key stakeholders.",
       image: Pic3,
+      date: "September 11, 2025",
     },
     {
       id: 4,
       author: "UNDP",
-      title: "Accelerate app development by using Github Copilot",
-      desc: "Learn how to leverage Github Copilot to enhance your app development process.",
+      title:
+        "MAGDALENE MUTHEE TURNING CRISIS INTO OPPORTUNITY WITH MOSORO AFYA",
+      desc: "Magdalene Muthee, a 32-year-old entrepreneur, is a living testament to resilience and innovation. In 2020, at the height of the COVID-19 pandemic, her business was born out of necessity.",
       image: Pic4,
+      date: "October 1, 2025",
     },
   ];
 
+  //states for news
   const [current, setCurrent] = useState(0);
   const [visibleItems, setVisibleItems] = useState(3);
 
@@ -78,17 +87,28 @@ const Insights = () => {
   };
 
   return (
-    <div className="mt-[1em] sm:mt-[5em] mb-[5em]">
-      <div className="px-[2em]  xl:px-[5em] mt-[30px]">
-        <h2 className="text-5xl  mb-8 text-zinc-800 ">
-          <span className="textItalic">Get ahead </span> with Insights from KAIA
-        </h2>
-        <p className="text-xl text-zinc-600  mb-[1em] lg:w-[65%] 2xl:w-[40%]">
-          Stay informed with the latest trends and insights in AI and technology
-          from KAIA's partners.
+    <div className="mt-[1em] sm:mt-[4em] mb-[4em] pt-[2em]">
+      <div className="px-[2em]  xl:px-[5em] my-[25px] text-center">
+        <h2 className="mb-3 headerText">News and Events</h2>
+        <p className="text-xl text-zinc-600  mb-[1em] ">
+          Stay updated with our news and events.
         </p>
+
+        <Link href="/newsletterform">
+          <button className="bg-[#0067b8] text-white px-6 py-3 rounded-md font-semibold  transition duration-300 cursor-pointer text-sm">
+            Sign up to our newsletter
+          </button>
+        </Link>
       </div>
-      {/*  */}
+      {/* News */}
+      <div className="px-[2em]  xl:px-[3em] mb-4 flex justify-end sm:justify-start text-zinc-600 font-medium cursor-pointer">
+        <Link
+          href="/news"
+          className="border border-gray-500 p-2 ml-6 rounded-xl"
+        >
+          <p>More News</p>
+        </Link>
+      </div>
       <div className="relative w-full overflow-hidden px-[1.7em]  xl:px-[3.9em]">
         {/* Slider Track */}
         <div
@@ -100,25 +120,23 @@ const Insights = () => {
           {items.map((item, index) => (
             <div
               key={item.id}
-              className="flex-shrink-0 relative px-3 "
+              className="flex-shrink-0 relative px-5 "
               style={{ width: `${100 / visibleItems}%` }}
             >
-              <div className="bg-white shadow-lg rounded-xl overflow-hidden h-full">
+              <div className="rounded-xl overflow-hidden h-full">
                 <Image
                   src={item.image}
                   alt={item.title}
-                  className="w-full h-40 sm:h-48 object-cover"
+                  className="w-full h-50 sm:h-70 object-cover"
                 />
                 <div className="p-4">
-                  <p className="text-sm text-gray-500 mb-4">
-                    {item.author} . Insight
-                  </p>
+                  <p className="text-sm text-gray-500 mb-4">{item.date}</p>
                   <h3 className="text-base sm:text-lg font-semibold mb-2 text-gray-600">
                     {item.title}
                   </h3>
                   <p className="text-gray-600 text-sm">
-                    {item.desc.length > 70
-                      ? item.desc.slice(0, 70) + "..."
+                    {item.desc.length > 140
+                      ? item.desc.slice(0, 140) + "..."
                       : item.desc}
                   </p>
                   <div className="flex items-center gap-1 mt-4 text-zinc-600 hover:text-zinc-800 font-medium">
@@ -127,9 +145,10 @@ const Insights = () => {
                   </div>
                 </div>
               </div>
+              <div />
               {/* Vertical Divider */}
               {index !== items.length - 1 && (
-                <div className="absolute top-0 right-0 w-[1px] h-full bg-black"></div>
+                <div className="absolute top-0 right-0 w-[1px] h-full bg-black "></div>
               )}
             </div>
           ))}
@@ -167,8 +186,9 @@ const Insights = () => {
         </div>
       </div>
       {/*  */}
+      <div className="my-3" />
     </div>
   );
 };
 
-export default Insights;
+export default NewsCarousel;

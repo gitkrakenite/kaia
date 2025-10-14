@@ -16,9 +16,9 @@ const NewsletterForm = () => {
       </div>
 
       <div className=" w-[100%] md:w-[75%] lg:w-[55%] mx-auto my-[10px] sm:my-[3em] cardShadow p-[10px] sm:p-[3em] rounded-lg">
-        <h1 className="text-5xl mb-3 font-bold">KAIA</h1>
+        <h1 className="text-5xl mb-3 font-bold">Kenya AI Skilling Alliance</h1>
         <h2 className="text-3xl mb-8 text-gray-600">
-          SUBSCRIBE TO THE KAIA <span className="textItalic">NEWSLETTER</span>
+          Subscribe to our Newsletter
         </h2>
 
         <div>
@@ -73,8 +73,8 @@ const NewsletterForm = () => {
             <div className="flex items-center gap-2 mb-8">
               <input type="checkbox" id="agree" name="agree" required />
               <label htmlFor="agree">
-                I agree to receive the KAIA newsletter and other promotional
-                materials.
+                I agree to receive the Kenya AI Skilling Alliance newsletter and
+                other promotional materials.
               </label>
             </div>
 
@@ -84,9 +84,9 @@ const NewsletterForm = () => {
                 more information on how to unsubscribe,
               </p>
               <p>
-                By clicking submit below, you consent to allow KAIA to store and
-                process the personal information submitted above to provide you
-                the content requested.
+                By clicking submit below, you consent to the allow Kenya AI
+                Skilling Alliance to store and process the personal information
+                submitted above to provide you the content requested.
               </p>
             </div>
 

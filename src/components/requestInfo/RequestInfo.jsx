@@ -24,7 +24,7 @@ const RequestInfo = () => {
         {/* content overlay */}
         <div className="absolute w-full h-full top-0 px-[2em] xl:px-[5em] flex flex-col justify-center">
           <div>
-            <h2 className="text-3xl sm:text-5xl font-bold mb-[16px] text-white text-center">
+            <h2 className=" text-[2.4em] font-[500] mb-[16px] text-white text-center">
               Want to know more ?
             </h2>
             <p className="text-center text-white text-lg mb-[1.4em]">

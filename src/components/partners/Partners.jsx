@@ -11,11 +11,9 @@ const Partners = () => {
   return (
     <div className="mt-[3em]">
       <div>
-        <h2 className="text-5xl text-center  mb-8 text-zinc-800 ">
-          Our Top <span className="textItalic">Partners</span>
-        </h2>
+        <h2 className=" text-center  mb-8 headerText ">In Partnership with</h2>
 
-        <div className="flex flex-wrap justify-center  gap-10 mt-3">
+        <div className="flex flex-wrap justify-center items-center gap-10 mt-3">
           <Image
             src={ministry}
             alt="ministry"
@@ -26,30 +24,22 @@ const Partners = () => {
           <Image
             src={KEPSA}
             alt="kepsa"
-            height={50}
-            width={80}
-            className="object-contain"
+            className="object-contain h-[80px] w-[120px]"
           />
           <Image
             src={Mic}
             alt="microsoft"
-            height={100}
-            width={220}
-            className="object-contain"
+            className="object-contain h-[100px] w-[130px]"
           />
           <Image
             src={ilo}
             alt="ilo"
-            height={100}
-            width={220}
-            className="object-contain"
+            className="object-contain h-[50px] w-[120px]"
           />
           <Image
             src={undp}
             alt="undp"
-            height={100}
-            width={200}
-            className="object-contain"
+            className="object-contain h-[90px] w-[120px]"
           />
         </div>
       </div>

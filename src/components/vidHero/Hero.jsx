@@ -29,7 +29,7 @@ const VidHero = () => {
 
   return (
     <div className="">
-      <div className="relative w-full h-[98vh] overflow-hidden">
+      <div className="relative w-full h-[90vh] overflow-hidden">
         {/* background video */}
         <video
           //key={currentVideo} // ensures reload when video index changes
@@ -49,34 +49,23 @@ const VidHero = () => {
         <div className="absolute w-full h-full top-0 flex flex-col justify-center items-center px-2 sm:px-5 text-white gap-5">
           <div>
             <h2
-              className="text-center text-3xl md:text-5xl lg:text-6xl font-bold"
+              className="text-center text-3xl md:text-3xl lg:text-5xl font-bold"
               style={{ lineHeight: "1.7em" }}
             >
-              KENYA ARTIFICIAL INTELLIGENCE ALLIANCE
-            </h2>
-            <h2
-              className="text-center text-3xl md:text-5xl lg:text-6xl font-bold"
-              style={{ lineHeight: "1.7em" }}
-            >
-              KAIA
+              Kenya AI Skilling Alliance
             </h2>
           </div>
           <p className=" text-xl md:text-2xl text-center max-w-4xl">
-            KAIA is the central hub connecting stakeholders, aligning
-            strategies, and building the guardrails for scalable, ethical, and
-            transformative AI adoption across the nation.
+            Building Kenya's AI Talent Force
           </p>
 
           <div className="mt-5 flex flex-col gap-2">
-            <p className="text-md mb-5 text-center max-w-2xl">
-              Join us in shaping the future of AI in Kenya.
-            </p>
             <div className="flex justify-center gap-5 mt-4">
               <p
                 className={styles.heroButton}
                 onClick={() => handleMembershipForm()}
               >
-                Join Us Today
+                Join the Alliance.
               </p>
             </div>
           </div>

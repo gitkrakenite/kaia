@@ -6,6 +6,20 @@
   box-sizing: border-box;
 } */
 
+/* work on the fonts, color and size, header should be same size, font and color, don't make text too big for headers */
+.normalText {
+  font-family: "Segoe UI";
+}
+
+.headerText {
+  font-weight: 500;
+  font-size: 2.4em !important;
+  color: #0067b8;
+}
+.subheaderText {
+  font-family: "Segoe UI semibold";
+}
+
 .triangle {
   border-left: 20px solid transparent;
   border-right: 20px solid transparent;

@@ -16,10 +16,8 @@ const MembershipForm = () => {
       </div>
 
       <div className=" w-[100%] md:w-[75%] lg:w-[55%] mx-auto my-[10px] sm:my-[1em] cardShadow p-[10px] sm:p-[3em] rounded-lg">
-        <h1 className="text-5xl mb-3 font-bold">KAIA</h1>
-        <h2 className="text-3xl mb-3 text-gray-600">
-          Apply to be a member <span className="textItalic">of KAIA</span>
-        </h2>
+        <h1 className="text-5xl mb-3 font-bold">Kenya AI Skilling Alliance</h1>
+        <h2 className="text-3xl mb-3 text-gray-600">Apply to be a member</h2>
         <p className="text-gray-600 mb-1">
           Membership is free and open to organizations, associations, and
           business networks.

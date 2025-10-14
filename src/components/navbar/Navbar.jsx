@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useState } from "react";
 import { AiOutlineClose, AiOutlineMenu } from "react-icons/ai";
 import styles from "./navbar.module.css";
+import Logo from "@/../public/kaii.png";
+import Image from "next/image";
 
 const Navbar = () => {
   const Navlinks = [
@@ -12,8 +14,11 @@ const Navbar = () => {
     { id: 3, title: "Membership", goTo: "/membership" },
     // { id: 4, title: "Events", goTo: "#" },
     // { id: 5, title: "Insights", goTo: "/insights" },
-    { id: 5, title: "Request information", goTo: "/contact" },
-    { id: 6, title: "Account", goTo: "/login" },
+    { id: 7, title: "AI Learning", goTo: "/" },
+    { id: 9, title: "Events", goTo: "/" },
+    { id: 8, title: "News", goTo: "/" },
+    { id: 5, title: "Contact Us", goTo: "/contact" },
+    // { id: 6, title: "Account", goTo: "/login" },
   ];
 
   const [toggle, setToggle] = useState(false);
@@ -32,13 +37,15 @@ const Navbar = () => {
       >
         <div className="flex justify-between items-center">
           <div>
-            <Link href="/">
-              {/* <img src={Logo} loading="lazy" alt="" className="h-14 w-14" /> */}
-              <h2 className="font-bold text-3xl">KAIA</h2>
+            <Link href="/" className="flex items-center gap-3">
+              <Image src={Logo} alt="" className="h-10 w-10 object-contain" />
+              <h2 className="font-bold text-2xl text-gray-600">
+                AI Skilling Alliance
+              </h2>
             </Link>
           </div>
           <div>
-            <ul className="flex gap-[40px]">
+            <ul className="flex gap-[30px]">
               {Navlinks.map((item) => (
                 <li
                   key={item.id}
@@ -56,6 +63,16 @@ const Navbar = () => {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="https://skills.ai4sp.org/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="bg-[#0067b8] text-white px-3 lg:px-3 py-2 rounded-md text-md text-center"
+                >
+                  Skills assessment
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
