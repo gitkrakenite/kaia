@@ -7,12 +7,13 @@ import Industry from "@/../public/industry.jpg";
 import research from "@/../public/research.jpg";
 import startup from "@/../public/startup.jpg";
 import civil from "@/../public/civil.jpg";
+import Speech from "@/../public/speech.jpg";
 
 const WhyJoin = () => {
   const benefits = [
     {
       title: "For Government & Policymakers",
-      photo: Govern,
+      photo: Speech,
       points: [
         {
           title: "Shape National AI Strategy",
@@ -136,29 +137,28 @@ const WhyJoin = () => {
         {
           title: "Access Knowledge for Advocacy",
           description:
-            "Leverage KAIA's research and resources to build informed, powerful campaigns around responsible AI.",
+            "Leverage Kenya AI Skilling Alliance's research and resources to build informed, powerful campaigns around responsible AI.",
         },
       ],
     },
   ];
 
   return (
-    <div className="mt-[3.5em] p-5">
+    <div className="mt-[1em] p-5 ">
       {/*  */}
-      <h2 className="text-3xl sm:text-5xl font-bold mb-8 text-zinc-800 text-center">
-        Benefits of Joining KAIA
-      </h2>
-      <p className="text-xl text-zinc-600 text-center mb-[1em]">
-        KAIA offers unique value to every stakeholder in the ecosystem. Discover
-        how you can contribute, collaborate, and grow.
+      <h2 className=" mb-4 headerText text-center">Why Join the Alliance</h2>
+      <p className="text-xl  text-center mb-[1em]">
+        The Kenya AI Skilling Alliance offers unique value to every stakeholder
+        across the ecosystem. Discover how you can collaborate and contribute to
+        the mission.
       </p>
       {/*  */}
-      <div className=" w-[100%] md:w-[90%] lg:w-[75%] 2xl:w-[60%] mx-auto mt-[4em]">
+      <div className=" w-[100%] md:w-[90%] lg:w-[75%] 2xl:w-[60%] mx-auto mt-[3em] ">
         <div>
           {benefits.map((benefit, index) => (
             <div
               key={index}
-              className="flex flex-col sm:flex-row items-center mb-[5em]"
+              className="flex flex-col sm:flex-row items-center mb-[1em]"
             >
               {index % 2 === 0 ? (
                 <>

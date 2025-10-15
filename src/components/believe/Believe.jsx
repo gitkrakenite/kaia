@@ -19,9 +19,10 @@ const Believe = () => {
         style={{ lineHeight: "1.4em" }}
       >
         The Kenya AI Skilling Alliance brings together government, industry,
-        academia, and civil society to create a digitally skilled workforce by
-        developing inclusive, ethical, and future-ready AI talent and policies
-        that position Kenya as a leader in responsible AI adoption.
+        academia, research and civil society to build an AI empowered nation by
+        delivering AI skilling programs and developing inclusive, ethical
+        policies and frameworks that position Kenya as a leader in responsible
+        AI adoption.
       </p>
     </div>
   );

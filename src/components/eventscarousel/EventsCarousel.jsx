@@ -110,20 +110,20 @@ const EventsCarousel = () => {
                   />
                   <div className="p-4">
                     <p className="text-sm text-gray-500 mb-4">Event</p>
-                    <h3 className="text-base sm:text-lg font-semibold mb-2 text-gray-600">
+                    <h3 className="text-base sm:text-lg font-semibold mb-2 ">
                       {item.title}
                     </h3>
-                    <p className="text-gray-600 text-sm">
+                    <p className=" text-sm">
                       {item.desc.length > 70
                         ? item.desc.slice(0, 70) + "..."
                         : item.desc}
                     </p>
                     <div className="mt-4">
-                      <div className="flex items-center gap-3  text-gray-500 mb-2">
+                      <div className="flex items-center gap-3  text-gray-700 mb-2">
                         <MdDateRange className="text-lg text-[#0067b8]" />
                         <p className="text-sm">{item.date}</p>
                       </div>
-                      <div className="flex items-center gap-3  text-gray-500 mb-2">
+                      <div className="flex items-center gap-3  text-gray-700 mb-2">
                         <IoLocationSharp className="text-lg text-[#0067b8]" />
                         <p className="text-sm">{item.venue}</p>
                       </div>

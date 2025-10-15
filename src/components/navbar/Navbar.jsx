@@ -14,9 +14,9 @@ const Navbar = () => {
     { id: 3, title: "Membership", goTo: "/membership" },
     // { id: 4, title: "Events", goTo: "#" },
     // { id: 5, title: "Insights", goTo: "/insights" },
-    { id: 7, title: "AI Learning", goTo: "/" },
-    { id: 9, title: "Events", goTo: "/" },
-    { id: 8, title: "News", goTo: "/" },
+    { id: 7, title: "AI Learning", goTo: "/learn" },
+    { id: 9, title: "Events", goTo: "/events" },
+    { id: 8, title: "News", goTo: "/news" },
     { id: 5, title: "Contact Us", goTo: "/contact" },
     // { id: 6, title: "Account", goTo: "/login" },
   ];
@@ -88,9 +88,11 @@ const Navbar = () => {
           }}
         >
           <div>
-            <Link href="/">
-              {/* <img src={Logo} loading="lazy" alt="" className="h-14 w-14" /> */}
-              <h2 className="font-bold text-3xl">KAIA</h2>
+            <Link href="/" className="flex items-center gap-3">
+              <Image src={Logo} alt="" className="h-10 w-10 object-contain" />
+              <h2 className="font-bold text-xl text-gray-600">
+                AI Skilling Alliance
+              </h2>
             </Link>
           </div>
           <div>
@@ -115,7 +117,7 @@ const Navbar = () => {
             <div>
               <Link href="/">
                 {/* <img src={Logo} loading="lazy" alt="" className="h-14 w-14" /> */}
-                <h2 className="font-bold text-3xl">KAIA</h2>
+                {/* <h2 className="font-bold text-3xl">KAIA</h2> */}
               </Link>
             </div>
             <div>
@@ -148,6 +150,16 @@ const Navbar = () => {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="https://skills.ai4sp.org/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="bg-[#0067b8] text-white px-3 lg:px-3 py-2 rounded-md text-md text-center"
+                >
+                  Skills assessment
+                </Link>
+              </li>
             </ul>
           </div>
           {/*  */}

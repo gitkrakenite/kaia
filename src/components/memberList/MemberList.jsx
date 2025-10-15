@@ -67,21 +67,24 @@ const MemberList = () => {
     },
   ];
   return (
-    <div className="px-[2em]  xl:px-[5em] mt-[2em]">
+    <div className="px-[2em]  xl:px-[5em] mt-[1em] bg-gray-100 py-[2em]">
+      <h2 className=" mb-4 headerText text-center">Alliance Members</h2>
       <div className="">
         {/* search */}
-        <p className="mb-2 ">Search</p>
-        <div
-          className="flex justify-start mb-[2em] items-center gap-4 border 
+        <div>
+          <p className="mb-2 ">Search</p>
+          <div
+            className="flex justify-start mb-[2em] items-center gap-4 border 
         border-gray-400 w-[65%]  sm:w-[45%]  lg:w-[30%] xl:w-[20%] p-2 rounded-xl"
-        >
-          <IoIosSearch className="text-2xl font-bold " />
-          <input
-            type="text"
-            placeholder="Search"
-            style={{ outline: "none" }}
-            className="w-full"
-          />
+          >
+            <IoIosSearch className="text-2xl font-bold " />
+            <input
+              type="text"
+              placeholder="Search"
+              style={{ outline: "none" }}
+              className="w-full"
+            />
+          </div>
         </div>
 
         <p className="mt-[2em] mb-10 text-end">{members.length} results</p>
@@ -98,7 +101,7 @@ const MemberList = () => {
                     height={100}
                   />
                 </div>
-                <div>
+                {/* <div>
                   <div className="flex justify-between items-center mb-1">
                     <p className="my-2 text-sm text-gray-600">
                       {member.joiningYear}
@@ -106,7 +109,7 @@ const MemberList = () => {
                     <p className="text-gray-700">{member.sector}</p>
                   </div>
                   <p>{member.title}</p>
-                </div>
+                </div> */}
               </div>
             </Link>
           ))}

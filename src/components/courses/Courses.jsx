@@ -128,10 +128,7 @@ const Courses = () => {
           ))}
         </div>
 
-        <Link
-          href="https://kepsa-dseap.azurefd.net/"
-          className="flex justify-center cursor-pointer"
-        >
+        <Link href="/learn" className="flex justify-center cursor-pointer">
           <button className="bg-[#0067b8] text-white px-4 py-2 rounded-md cursor-pointer">
             Unlock your AI skills
           </button>

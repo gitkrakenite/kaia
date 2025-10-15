@@ -49,13 +49,13 @@ const VidHero = () => {
         <div className="absolute w-full h-full top-0 flex flex-col justify-center items-center px-2 sm:px-5 text-white gap-5">
           <div>
             <h2
-              className="text-center text-3xl md:text-3xl lg:text-5xl font-bold"
+              className="text-center text-3xl md:text-4xl font-bold"
               style={{ lineHeight: "1.7em" }}
             >
               Kenya AI Skilling Alliance
             </h2>
           </div>
-          <p className=" text-xl md:text-2xl text-center max-w-4xl">
+          <p className=" text-xl  text-center max-w-4xl">
             Building Kenya's AI Talent Force
           </p>
 

@@ -28,7 +28,7 @@ const NewsCarousel = () => {
     {
       id: 2,
       author: "KEPSA",
-      title: "TEXTILE & APPAREL ROUNDTABLE ON THE SIDELINES OF UNGA",
+      title: "Textile & Apparel Roundtable on the Sidelines of UNGA",
       desc: "The top 10 U.S. retailers and importers of apparel, along with the American Apparel & Footwear Association (AAFA), met with Hon. Lee Kinyanjui, Cabinet Secretary, Ministry of Investments, Trade, and Industry (MITI) in New York on 24th September 2025. Kenya Inv",
       image: Pic2,
       date: "September 1, 2025",
@@ -37,7 +37,7 @@ const NewsCarousel = () => {
       id: 3,
       author: "KEPSA",
       title:
-        "KEPSA AND DEL MONTE KENYA ENGAGE ON POLICY AND INVESTMENT EXPANSION",
+        "KEPSA and Del Monte Kenya Engage on Policy and Investment Expansion",
       desc: "During the meeting, KEPSA acknowledged Del Monte's status as a reputable and compliant investor in Kenya, exhibiting high ethical standards. As a member of KEPSA, Del Monte will receive support on relevant policy and regulatory issues to facilitate fair resolutions with key stakeholders.",
       image: Pic3,
       date: "September 11, 2025",
@@ -46,7 +46,7 @@ const NewsCarousel = () => {
       id: 4,
       author: "UNDP",
       title:
-        "MAGDALENE MUTHEE TURNING CRISIS INTO OPPORTUNITY WITH MOSORO AFYA",
+        "Magdalene Muthee Turning Crisis into Opportunity with Mosoro Afya",
       desc: "Magdalene Muthee, a 32-year-old entrepreneur, is a living testament to resilience and innovation. In 2020, at the height of the COVID-19 pandemic, her business was born out of necessity.",
       image: Pic4,
       date: "October 1, 2025",
@@ -130,16 +130,16 @@ const NewsCarousel = () => {
                   className="w-full h-50 sm:h-70 object-cover"
                 />
                 <div className="p-4">
-                  <p className="text-sm text-gray-500 mb-4">{item.date}</p>
-                  <h3 className="text-base sm:text-lg font-semibold mb-2 text-gray-600">
+                  <p className="text-sm  mb-4">{item.date}</p>
+                  <h3 className="text-base font-semibold mb-2 ">
                     {item.title}
                   </h3>
-                  <p className="text-gray-600 text-sm">
+                  <p className=" text-sm">
                     {item.desc.length > 140
                       ? item.desc.slice(0, 140) + "..."
                       : item.desc}
                   </p>
-                  <div className="flex items-center gap-1 mt-4 text-zinc-600 hover:text-zinc-800 font-medium">
+                  <div className="flex items-center gap-1 mt-4 font-medium">
                     <p className="">Read more</p>
                     <MdKeyboardArrowRight className="text-xl mt-[2.2px] " />
                   </div>

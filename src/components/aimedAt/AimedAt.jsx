@@ -42,7 +42,7 @@ const AimedAt = () => {
 
   return (
     <div className="mt-[3em]">
-      <div className="relative w-full h-[77vh] sm:h-[65vh] overflow-hidden">
+      <div className="relative w-full h-[85vh] sm:h-[65vh] overflow-hidden">
         <Image
           src={BackImg}
           alt="BackImage"
@@ -55,7 +55,7 @@ const AimedAt = () => {
         {/* content overlay */}
         <div className="absolute w-full h-full top-0 px-[2em] xl:px-[5em] flex flex-col justify-center">
           <div>
-            <h2 className="text-[2.4em] font-[500] mb-[1.4em] text-white text-center">
+            <h2 className="text-[2.4em] font-[500] mb-[1em] sm:mb-[1.4em]  text-white text-center">
               Who can join
             </h2>
             <div className=" sm:w-[90%]  lg-[70%] xl:w-[65%] m-auto grid grid-cols-1 md:grid-cols-2 gap-8">
